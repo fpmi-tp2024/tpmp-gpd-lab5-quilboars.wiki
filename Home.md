@@ -13,6 +13,6 @@ More info: ...
 
 # Contributing:
 
-Michael Romanov</br>
-Alexander Yurevich</br>
+Michael Romanov </br>
+Alexander Yurevich </br>
 Konstantin Sandovich
