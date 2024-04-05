@@ -8,8 +8,14 @@ Jockeys are a part of a hippodrom staff.
 More info: ...
 
 # Installation: 
+Windows: run toolchain/build.bat
 
-...
+then open full_solution.sln and run a hippodrome project
+
+
+Linux: run toolchain/build.sh
+
+then run build/src/hippodrome
 
 # Contributing:
 
