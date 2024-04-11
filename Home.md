@@ -17,6 +17,6 @@ with an email and password as one of the following: owner, jockey, admin.
 
 # Contributing:
 
-Michael Romanov </br>
-Alexander Yurevich </br>
+Michael Romanov <br/>
+Alexander Yurevich <br/>
 Konstantin Sandovich
