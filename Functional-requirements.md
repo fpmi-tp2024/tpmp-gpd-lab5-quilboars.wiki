@@ -3,7 +3,7 @@
 
 #Functional requirements
 | Function | Requirement |
---------------------------
+|----------|-------------|
 |Select all races | Returns a list of all the races between a specific period of time|
 |Select best horse | Displays information about the horse that has the most amount of wins|
 |Select Owners' horses info| Returns information about all the horses of a specific owner|
