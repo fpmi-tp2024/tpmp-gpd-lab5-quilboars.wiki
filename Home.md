@@ -2,20 +2,14 @@
 
 # Description: 
 
-Hippodrome regulary holds horse races. Horses on a race are registred by owners. 
-Every horse is ridden by a jockey, who is free to ride different horses on different races. 
-Jockeys are a part of a hippodrom staff.
-More info: ...
+The Hippodrome regularly holds horse races. Horses on a race are registered by owners. 
+Every horse is ridden by a jockey, who is free to ride different horses in different races. 
+Jockeys are part of the hippodrome staff. The system gives users the ability to register(sign in)
+with an email and password as one of the following: owner, jockey, admin.
 
-# Installation: 
-Windows: run toolchain/build.bat
+# Wiki links
 
-then open full_solution.sln and run a hippodrome project
-
-
-Linux: run toolchain/build.sh
-
-then run build/src/hippodrome
+# Github Pages
 
 # Contributing:
 
