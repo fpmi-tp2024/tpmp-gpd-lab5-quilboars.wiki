@@ -1,4 +1,4 @@
-# Project Name: Hippodrome
+# Hippodrome
 
 # Description: 
 
