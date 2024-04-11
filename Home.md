@@ -8,7 +8,11 @@ Jockeys are part of the hippodrome staff. The system gives users the ability to 
 with an email and password as one of the following: owner, jockey, admin.
 
 # Wiki links
-
+- [Glossary](https://github.com/fpmi-tp2024/tpmp-gpd-lab5-quilboars/wiki/Glossary)
+- [Functional Requirements](https://github.com/fpmi-tp2024/tpmp-gpd-lab5-quilboars/wiki/Functional-requirements)
+- [Project Specification](https://github.com/fpmi-tp2024/tpmp-gpd-lab5-quilboars/wiki/Project-specification)
+- [Additional Specification](https://github.com/fpmi-tp2024/tpmp-gpd-lab5-quilboars/wiki/Additional-specification)
+- [Database scheme](https://github.com/fpmi-tp2024/tpmp-gpd-lab5-quilboars/wiki/Database-scheme)
 # Github Pages
 
 # Contributing:
