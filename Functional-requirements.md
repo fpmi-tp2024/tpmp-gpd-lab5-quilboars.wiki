@@ -49,7 +49,7 @@ system displays an error message indicating that the email address is already in
 5. The user enters the values for the additional information<br/>
 **3. Postcondition:** If the entered data is valid and meets the database constraints the system preforms the operation.<br/>
 **4. Alternative path (Invalid data format):** <br/>
-    a. If the user enters data in an incorrect format or violates any data constraints (e.g., entering non existing data, invalid data type), the system displays an error message.<br/>
+nbsp nbsp nbsp nbsp a. If the user enters data in an incorrect format or violates any data constraints (e.g., entering non existing data, invalid data type), the system displays an error message.<br/>
     b. The user is prompted to correct the data format or values before redoing the operation.<br/>
 
 
