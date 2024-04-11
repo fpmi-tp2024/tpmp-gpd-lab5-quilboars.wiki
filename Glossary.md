@@ -4,7 +4,7 @@ General terminology used in the project
 |----------|----------|
 | Horse |An animal and participant of a races. A Horse has an owner and participates in a race with its jockey. A horse is described with its nickname, age, experience, price|
 | Jockey | The individual responsible for riding and guiding the horse during a race. They are skilled professionals who often undergo rigorous training to develop the necessary expertise in horse riding and racing tactics. A jockey is described with his name, experience, birthdate and address |
-| Owner | The owner of a horse is the individual or entity that possesses legal ownership and responsibility for the horse. An owner has the right to register his horse into a race |
+| Owner | The owner of a horse is the individual or entity that possesses legal ownership and responsibility for the horse. An owner has the right to register his horse into a race. An owner is described with his name, birthdate and address |
 | Role | A user role defines the level of access, permissions, and responsibilities that a user has within the system. |
 | Admin | A user with administrative privileges, enabling them to oversee and manage the application's functionality, prize pools, race records and permissions. Admins have the highest level of access and control within the application.|
 | Prize | The amount of money which is distributed among the winners of a race (first 3 paces on the podium) |
