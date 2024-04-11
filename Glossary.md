@@ -1,4 +1,10 @@
-| Header 1 | Header 2 |
+General terminology used in the project
+
+| Term | Definition |
 |----------|----------|
-| Row 1, Column 1 | Row 1, Column 2 |
-| Row 2, Column 1 | Row 2, Column 2 |
+| Horse | Row 1, Column 2 |
+| Jockey | Row 2, Column 2 |
+| Jockey | Row 2, Column 2 |
+| Jockey | Row 2, Column 2 |
+| Jockey | Row 2, Column 2 |
+| Jockey | Row 2, Column 2 |
