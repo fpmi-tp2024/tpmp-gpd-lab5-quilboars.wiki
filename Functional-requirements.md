@@ -21,7 +21,7 @@
 |Delete race| |
 |Distribute prize| |
 
-#Text scenarios 
+# Text scenarios 
 ## User login
 **1. Precondition:** The user is on the login screen of the system
 2. The user enters their username and password into the system
@@ -31,7 +31,7 @@
     b. The user is prompted to re-enter their credentials.
 
 ## User registration
-**1. Precondition:** the user is on the registration screen of the system
+**1. Precondition:** the user is on the registration screen of the system <br/>
 2. The user enters the required registration information, including email and password.
 **3.PostCondition:** If the entered information is valid and meets the system's requirements the user is granted access to their new account.
 **4. Alternative path (Existing email):** 
@@ -42,7 +42,7 @@ system displays an error message indicating that the email address is already in
     a. If the entered password does not meet the system's password strength requirements (minimum 8 characters), the system displays an error message indicating that the password is weak.
     b. The user is prompted to choose a stronger password that meets the specified requirements.
 
-##Using a function in the system
+## Using a function in the system
 **1. Precondition:** The user is logged into their account on the system 
 2. The user selects the option to use a function in the system (select, delete, update, insert, give prize)
 4. The system prompts the user with additional information about the operation (e.g. id of horse, prize amount)
