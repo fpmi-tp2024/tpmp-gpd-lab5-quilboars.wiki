@@ -14,6 +14,7 @@ with an email and password as one of the following: owner, jockey, admin.
 - [Additional Specification](https://github.com/fpmi-tp2024/tpmp-gpd-lab5-quilboars/wiki/Additional-specification)
 - [Database scheme](https://github.com/fpmi-tp2024/tpmp-gpd-lab5-quilboars/wiki/Database-scheme)
 # Github Pages
+- [pages website](https://fpmi-tp2024.github.io/tpmp-gpd-lab5-quilboars/)
 
 # Contributing:
 
